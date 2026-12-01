@@ -1,5 +1,7 @@
 ### python to VMD script for the visulazation of Numpy files from [inference](https://github.com/BJWiley233/E3_gas_probing/blob/main/inference.py#L1614)
 
+#### The default is to run on a batch of Sim[1..10] folders.  Edit script params to update for running on a single folder
+
 ```
 python python2vmd.py <folder_suffix> <tcl_file_prefix>
 
